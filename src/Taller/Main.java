@@ -64,7 +64,7 @@ public class Main {
 */
 	
 	
-
+/*
 	public static void main(String[] args) {
 	  // Crear varios objetos de Caso4_Contador
     Caso4_Contador obj1 = new Caso4_Contador();
@@ -76,7 +76,7 @@ public class Main {
     Caso4_Contador.mostrarContador();
 }
 
-
+/*
 
 	
 	
